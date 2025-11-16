@@ -1,0 +1,166 @@
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 320px;   
+  overflow-y: auto;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2a261c, #d96751);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.todo-container {
+  width: 600px;
+  max-width: 90%;
+  background: #1e1e2f;
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+.todo-container h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.filters {
+  text-align: center;
+  margin: 10px 0 20px 0;
+}
+
+.filters button {
+  background: #444;
+  color: #fff;
+  border: none;
+  margin: 0 5px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.filters button.active {
+  background: #3588e7;
+  color: #1e1e2f;
+}
+
+.filters button:hover {
+  background: #666;
+}
+
+.input-group {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+#addBtn {
+  background: #4064e7;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+}
+
+#addBtn:hover {
+  background: #0056b3;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#taskList li {
+  background: #2a2a40;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.task-left span {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+button.deleteBtn,
+button.editBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px 6px;
+  margin-left: 8px;
+}
+
+button.deleteBtn {
+  color: #ff4d4d;
+}
+
+button.editBtn {
+  color: #ffcc00;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+#taskCount {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #ccc;
+  border-top: 1px solid #333;
+  padding-top: 8px;
+}
+
+/* Hover Enhancements */
+button.deleteBtn:hover {
+  background: initial;
+  color: #323d9d;
+  transition: background 0.2s, color 0.2s;
+}
+
+button.editBtn:hover {
+  background: initial;
+  color: #323d9d;
+  transition: background 0.2s, color 0.2s;
+}
+
+.task-left input[type="checkbox"]:hover {
+  outline: 2px solid initial;
+  box-shadow: 0 0 6px #d6d8e9;
+  transition: outline 0.2s, box-shadow 0.2s;
+}
